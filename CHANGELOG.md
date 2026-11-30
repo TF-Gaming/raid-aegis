@@ -1,3 +1,16 @@
+# 1.25.0 (2026-11-30)
+
+
+### Bug Fixes
+
+* pin raid-collector-rs 121e571, the app sends the Summon Pool (Prism Shard) event, the player's counters there and Prism Crystals (d55acae)
+* pin raid-collector-rs a0ee5fa, the app sends what each event rule scores (the Gear Ascension Tournament's oils), so the event planner can plan it (fa2fd6e)
+
+
+### Features
+
+* layout auto-detection, the daemon picks the layout made for the installed Raid (7fcf2e4)
+
 ## 1.24.2 (2026-11-20)
 
 
