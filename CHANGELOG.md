@@ -1,3 +1,10 @@
+## 1.25.1 (2026-12-02)
+
+
+### Bug Fixes
+
+* pin raid-collector-rs 7677035, the app sends the roster and vault capacities (1d5e8bc)
+
 # 1.25.0 (2026-11-30)
 
 
