@@ -1,3 +1,10 @@
+# 1.26.0 (2026-12-04)
+
+
+### Features
+
+* capture path events (Hero's Path) for the website's map (a3dbd8e)
+
 ## 1.25.1 (2026-12-02)
 
 
