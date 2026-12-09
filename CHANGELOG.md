@@ -1,3 +1,10 @@
+## 1.26.1 (2026-12-09)
+
+
+### Bug Fixes
+
+* support Raid 12.00.0 (layout raid_v2026_12, picked automatically for that build) (a25d2b5)
+
 # 1.26.0 (2026-12-04)
 
 
