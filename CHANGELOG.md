@@ -1,3 +1,18 @@
+# 1.27.0 (2026-12-16)
+
+
+### Bug Fixes
+
+* quick battles are sent too, and Hydra fights only once their result is kept (f6c017a)
+* the tray menu keeps its Quit after a Live Updates or auto-start toggle (8afbc36)
+* tournament and event rewards say which champions they give (c509928)
+
+
+### Features
+
+* send a summary of each finished battle, with Clan Boss and Hydra damage per champion (de5a6bb)
+* send the player's Abyss Devourer (Live Boss) state for the website's page (663feff)
+
 ## 1.26.1 (2026-12-09)
 
 

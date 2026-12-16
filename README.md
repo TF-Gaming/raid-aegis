@@ -13,6 +13,8 @@ tracking.
 - **Artifacts & Relics** — every piece you own, with full stat breakdowns.
 - **Account overview** — level, XP progress, resources, shards, and your in-game profile picture and frame.
 - **Boss Battles** — current-cycle team power, damage, and boss HP for Clan Boss, Hydra, and Chimera.
+- **Abyss Devourer** — the current raid, your keys, your best damage and rating on each difficulty, and your recent fights. Your teammates stay anonymous: no names or ids.
+- **Battle history** — every battle you finish while the app runs: result, run time, and each champion's damage, healing and damage taken. Clan Boss and Hydra damage per champion per fight, Quick Battles included (a Hydra fight only once you keep its result). Opponents are champion types only.
 - **Dungeon Teams** — the team currently set for each farming dungeon.
 - **Great Hall** — every affinity/stat upgrade level at a glance.
 - **Inbox** — a browsable view of your in-game mailbox.
