@@ -1,3 +1,17 @@
+# 1.28.0 (2026-12-17)
+
+
+### Bug Fixes
+
+* the TF Gaming crest is redrawn without the pale fringe on dark backgrounds (50d986d)
+* the tray icon fills its slot, using the crest cropped tight (80214c1)
+* the window shows each battle captured, and battle capture errors that last (eaa32d2)
+
+
+### Features
+
+* battles are sent with what they paid: rewards, points and mastery (6c4321e)
+
 # 1.27.0 (2026-12-16)
 
 
