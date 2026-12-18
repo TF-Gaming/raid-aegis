@@ -1,3 +1,17 @@
+# 1.29.0 (2026-12-18)
+
+
+### Bug Fixes
+
+* a mission reward lists its champions once (c883748)
+* a new install links and uploads without surprises: upload on link, a message when permission is refused, one copy at a time, Raid Aegis wording (31e179c)
+* the error dialog is wide enough to read (54f0a28)
+
+
+### Features
+
+* the daemon carries the Raid Aegis shield, its own logo, in place of the TF Gaming crest (c281e6c)
+
 # 1.28.0 (2026-12-17)
 
 

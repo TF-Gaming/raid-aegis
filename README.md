@@ -30,7 +30,12 @@ All of it updates live — leave the dashboard open in a browser and watch it ch
 3. Reading live game data needs elevated access, so Raid Aegis also asks Windows for it each time
    it starts — see **Is this safe?** below. Installing under Program Files means no other program
    running as you can swap the app for something else behind that prompt.
-4. That's it — Raid Aegis connects itself and your dashboard starts filling in automatically.
+4. The first time it starts, Raid Aegis shows a short code and an **Open sign-in page** button. Click it: your browser opens your
+   Raid Aegis account with the code filled in. Sign in if asked, check the code matches, and click **Approve device**.
+5. Open Raid. Within moments your dashboard starts filling in, and it stays up to date while you play.
+
+If you say No to Windows' permission prompt, Raid Aegis tells you it needs that permission and closes: start it again and click Yes.
+Starting Raid Aegis again while it is already running just brings up its window.
 
 Raid Aegis lives in your system tray. Right-click the icon to show the window, pause live
 updates, enable auto-start on login, or quit.
