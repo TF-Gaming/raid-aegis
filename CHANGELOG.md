@@ -1,3 +1,10 @@
+## 1.30.1 (2026-12-23)
+
+
+### Bug Fixes
+
+* a regenerating Clan Boss key no longer uploads every 10 s; a 15-minute heartbeat keeps the site fresh (0d020d0)
+
 # 1.30.0 (2026-12-23)
 
 
