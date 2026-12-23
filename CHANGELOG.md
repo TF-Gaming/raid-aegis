@@ -1,3 +1,30 @@
+# 1.30.0 (2026-12-23)
+
+
+### Bug Fixes
+
+* a battle the server always refuses no longer stops a player's whole sync (ff7e0f8)
+* a failed upload is tried again with a growing wait and the latest data, and errors show the server's own message (879b5dc)
+* a refused link is kept and tried again, and nothing opens over the game (318d5f1)
+* a release can't be tagged unsigned once the app checks signatures (dafe158)
+* after a Raid update the app checks for its own update at once, and no longer offers to exit (6da2038)
+* an update no longer turns start-with-Windows back on (cba4d86)
+* an upload is never redirected, and a redirect says where it pointed (f461072)
+* each class-name scan's time goes to the log, and Push Now retries a failed one (6b31a50)
+* pin raid-collector-rs v0.2.0 (90f6632)
+* the collector pin is always a released collector, and the pre-commit hook no longer re-pins it (2180ad6)
+* the data list says Progressive Chance is a card on the Shard mercy page (184662c)
+* two upload tests answer the gzip probe as a server without gzip (fa43036)
+
+
+### Features
+
+* bump raid-collector-rs for its own version number and a spaced-out class-name scan (d5fc3b3)
+* the app keeps a log file, and a start that fails says why (1c04286)
+* the app shows and logs the collector's own version beside its own (a38fced)
+* uploads carry the Progressive Chance event (picks and multipliers) (695fdd3)
+* uploads go gzipped to a server that says it takes them (3ec57bb)
+
 # 1.29.0 (2026-12-18)
 
 
