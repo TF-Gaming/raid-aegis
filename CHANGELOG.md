@@ -1,3 +1,22 @@
+# 1.31.0 (2026-12-30)
+
+
+### Bug Fixes
+
+* the partial-upload test sends a refused full upload as one, so it tests what it says (30aba43)
+
+
+### Features
+
+* "Show What We Send" offers your last full upload and your latest upload, without opening the data folder (8de1af6)
+* "Show What We Send" opens the folder with a copy of your last full upload beside the most recent one (9d74636)
+* a part of your game that can't be read is flagged in the log, the window and the upload, instead of being sent silently from an old read (d518428)
+* clanmates' Clan Boss hits and clan rating changes no longer upload your whole account; they go with your next upload, within 15 minutes (04e9b8d)
+* only the parts of your account that changed are uploaded, when the server takes partial uploads (8736f1d), closes #98
+* the app is built with collector v0.3.0, so it sends your Talent Tree and its Scorched Visage (3e90f17)
+* the app sends your Great Hall Talent Tree, so the website can show your pins and what to unlock next (95698c4), closes #100
+* the readable copy of the last upload is written at most once a minute (5de80af)
+
 ## 1.30.1 (2026-12-23)
 
 
