@@ -1,3 +1,11 @@
+## 1.31.2 (2026-12-31)
+
+
+### Bug Fixes
+
+* the app is built with collector v0.3.4, so reopening Raid no longer sends its last Tag Team round again as a fourth round (59adab3)
+* the README says a reopened Raid sends nothing old from collector 0.3.4, and its one known limit (d9ae940)
+
 ## 1.31.1 (2026-12-31)
 
 
