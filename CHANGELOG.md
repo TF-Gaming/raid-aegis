@@ -1,3 +1,16 @@
+## 1.31.1 (2026-12-31)
+
+
+### Bug Fixes
+
+* a clanmate's Clan Boss fight is tested as no change, with the owner's full record as collector 0.3.1 reads it (1563c4d)
+* the app is built with collector v0.3.1, so clanmates' Clan Boss hits stop making it upload (6ada78c)
+* the app is built with collector v0.3.2, so Tag Team rounds carry their own start and rewards, and shields soaked show in Fight History (88f33e9)
+* the app is built with collector v0.3.3, so each quick Tag Team round is sent once with its own id and a reopened Raid sends nothing old (acf7095)
+* the app's bundled 12.00 layout has the Clan Boss and Hydra record offsets collector 0.3.1 needs (9c6b2b4)
+* the README gives a quick Tag Team round's own id and how to check rounds after installing collector 0.3.3 (6899bec)
+* the README says how to check Tag Team rounds and soaked shields after installing collector 0.3.2 (64daeac)
+
 # 1.31.0 (2026-12-30)
 
 
